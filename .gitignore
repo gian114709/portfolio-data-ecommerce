@@ -1,0 +1,4 @@
+ventas-demo.sqlite
+__pycache__/
+*.tar.gz
+*.tar
